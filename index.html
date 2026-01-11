@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz: Science Computers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+    <header class="app__header">
+        <h1 class="app__title">Quiz: Science Computers</h1>
+        <p class="app__subtitle" id="subtitle-section">Ответь на 5 вопросов по теме «Computers»</p>
+    </header>
+
+    <main class="quiz">
+        <!-- Блок состояния/инфо -->
+        <div class="quiz__status">
+            <span class="quiz__counter">Вопрос <span id="question-number">1</span>/5</span>
+            <span class="quiz__message" id="status-message">Нажми «Загрузить вопросы»</span>
+        </div>
+
+        <!-- Кнопка загрузки вопросов -->
+        <div class="quiz__controls">
+            <button id="load-btn" class="btn">Загрузить вопросы</button>
+        </div>
+
+        <!-- Сам вопрос -->
+        <section class="quiz__card">
+            <h2 class="quiz__question" id="question-text">
+                Здесь появится текст вопроса
+            </h2>
+
+            <!-- Варианты ответов -->
+            <form class="quiz__answers" id="answers-form">
+                <!-- Каждый вариант – это label + input -->
+                <label class="answer-option">
+                    <input type="radio" name="answer" value="option1">
+                    <span class="answer-option__text">Вариант ответа 1</span>
+                </label>
+
+                <label class="answer-option">
+                    <input type="radio" name="answer" value="option2">
+                    <span class="answer-option__text">Вариант ответа 2</span>
+                </label>
+
+                <label class="answer-option">
+                    <input type="radio" name="answer" value="option3">
+                    <span class="answer-option__text">Вариант ответа 3</span>
+                </label>
+
+                <label class="answer-option">
+                    <input type="radio" name="answer" value="option4">
+                    <span class="answer-option__text">Вариант ответа 4</span>
+                </label>
+            </form>
+
+            <!-- Кнопки действий -->
+            <div class="quiz__actions">
+                <button id="check-btn" class="btn btn--primary" disabled>Проверить ответ</button>
+                <button id="next-btn" class="btn btn--secondary" disabled>Следующий вопрос</button>
+            </div>
+        </section>
+
+        <!-- Итоговый результат -->
+        <section class="quiz__result" id="result-section" hidden>
+            <h2 class="quiz__result-title">Результат</h2>
+            <p class="quiz__result-text">
+                Ты ответил(а) правильно на <span id="correct-count">0</span> из 5 вопросов.
+            </p>
+            <button id="restart-btn" class="btn">Пройти ещё раз</button>
+        </section>
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
